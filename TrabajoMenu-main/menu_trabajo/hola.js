@@ -168,7 +168,7 @@ function mostrarFormulario() {
     //ejercicio 1!
     if (ejercicio === "1") {
       for(let i=3; i<101 ; i+=3){
-        resultado.innerHTML = "Los multiplos de 3 que hay entre 1 y 100 son: " + i;
+        resultado.innerHTML = "Los valores de 3 que hay entre 1 y 100 son: " + i;
     }
       //ejercicio 2!
     } else if (ejercicio === "2") {
